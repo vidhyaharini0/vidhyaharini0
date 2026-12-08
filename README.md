@@ -34,9 +34,9 @@ An AI-driven NLP research project applying Transformer-based language models to 
 
 ---
 
-### 🍕 [Papa's Pizzeria](https://github.com/vidhyaharini0/Papas-Pizzeria)
-
-A Dockerized full-stack restaurant ordering and management web application developed using **PHP, MySQL, JavaScript, HTML, CSS, and Docker**, featuring secure authentication, menu management, shopping cart functionality, and order processing.
+### 🍕 [Papa's Pizzeria](https://github.com/vidhyaharini0/Papas-Pizzeria) · [Live demo](https://papas-pizzeria.infy.click)
+ 
+A full-stack restaurant ordering and management web application developed using **PHP, MySQL, JavaScript, HTML, CSS, and Docker**, featuring secure authentication with modern password hashing, menu management, shopping cart functionality, and order processing with **Stripe Checkout (test mode)** and cash on delivery.
 
 ---
 
