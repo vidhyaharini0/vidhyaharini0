@@ -22,7 +22,7 @@ I enjoy designing intelligent systems that combine AI, data analytics, secure so
 
 # 🚀 Academic Projects
 
-### 🔐 [DEICMS-SS – Digital Evidence & Investigation Chain Management System](https://github.com/vidhyaharini0/DEICMS)
+### 🔐 [DEICMS – Digital Evidence & Investigation Chain Management System](https://github.com/vidhyaharini0/DEICMS)
 
 A secure digital forensics platform implementing cryptographic integrity verification, role-based access control, AI-assisted risk analysis, evidence lifecycle management, and chain-of-custody validation using **Python** and **Flask**.
 
